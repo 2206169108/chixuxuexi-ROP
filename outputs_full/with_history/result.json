@@ -1,0 +1,68 @@
+{
+  "mode": "with_history",
+  "features": [
+    "WOB",
+    "SPPA",
+    "Torque",
+    "RPM",
+    "TFLO",
+    "MudWeight",
+    "Diameter",
+    "HKLD",
+    "TVD",
+    "Gamma",
+    "LagROP"
+  ],
+  "best_model": {
+    "channels": [
+      16,
+      24
+    ],
+    "dropout": 0.1,
+    "lr": 0.001,
+    "batch": 256
+  },
+  "selected_epochs": 12,
+  "best_continual_strategy": {
+    "update_block": 250,
+    "replay_size": 1500,
+    "lr": 0.0001,
+    "epochs": 3
+  },
+  "A5_static_validation": {
+    "R2": 0.9863348100471351,
+    "RMSE": 1.8599069118499756,
+    "MAE": 0.3896910548210144,
+    "SMAPE_pct": 2.072751760482788
+  },
+  "A5_continual_strategy_validation": {
+    "R2": 0.9864379138911794,
+    "RMSE": 1.852877140045166,
+    "MAE": 0.397550106048584,
+    "SMAPE_pct": 2.473187208175659
+  },
+  "A6_summary": {
+    "R2": {
+      "mean": 0.9831368976206568,
+      "std": 0.00013029552663434589
+    },
+    "RMSE": {
+      "mean": 2.587442318598429,
+      "std": 0.009987652631235616
+    },
+    "MAE": {
+      "mean": 0.6133266488711039,
+      "std": 0.018682035174134592
+    },
+    "SMAPE_pct": {
+      "mean": 1.927098234494527,
+      "std": 0.3390570316188531
+    }
+  },
+  "seeds": [
+    21,
+    42,
+    84
+  ],
+  "median_plot_seed": 42
+}

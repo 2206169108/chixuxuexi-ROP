@@ -1,0 +1,26 @@
+# Raw drilling datasets (not redistributed)
+USROP_A*.csv
+
+# Python caches and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.conda/
+
+# IDE and local agent state
+.vscode/
+.agents/
+
+# Generated model binaries and exploratory outputs
+*.pt
+outputs/
+
+# Large point-by-point predictions; reproducible by running the script
+outputs_full/*/final_A6_predictions_median_seed.csv
+
+# Optuna storage for future optimization work
+*.db
+*.sqlite3
+optuna_journal*.log
+

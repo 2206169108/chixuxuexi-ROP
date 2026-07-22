@@ -1,0 +1,149 @@
+{
+  "profile": "full",
+  "elapsed_minutes": 19.63931061029434,
+  "source_files": [
+    "USROP_A 0 N-NA_F-9_Ad.csv",
+    "USROP_A 2 N-SH_F-14d.csv",
+    "USROP_A 3 N-SH-F-15d.csv",
+    "USROP_A 4 N-SH_F-15Sd.csv"
+  ],
+  "validation_file": "USROP_A 5 N-SH-F-5d.csv",
+  "final_test_file": "USROP_A 6 N-SH_F-9d.csv",
+  "results": [
+    {
+      "mode": "no_history",
+      "features": [
+        "WOB",
+        "SPPA",
+        "Torque",
+        "RPM",
+        "TFLO",
+        "MudWeight",
+        "Diameter",
+        "HKLD",
+        "TVD",
+        "Gamma"
+      ],
+      "best_model": {
+        "channels": [
+          32,
+          48
+        ],
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch": 256
+      },
+      "selected_epochs": 11,
+      "best_continual_strategy": {
+        "update_block": 250,
+        "replay_size": 750,
+        "lr": 0.0003,
+        "epochs": 5
+      },
+      "A5_static_validation": {
+        "R2": 0.126174700101914,
+        "RMSE": 14.873254776000977,
+        "MAE": 12.483183860778809,
+        "SMAPE_pct": 54.268489837646484
+      },
+      "A5_continual_strategy_validation": {
+        "R2": 0.4770448812905741,
+        "RMSE": 11.506040573120117,
+        "MAE": 7.954751491546631,
+        "SMAPE_pct": 36.913116455078125
+      },
+      "A6_summary": {
+        "R2": {
+          "mean": 0.44417951330243355,
+          "std": 0.052047065269703444
+        },
+        "RMSE": {
+          "mean": 14.848031361897787,
+          "std": 0.6918222802059861
+        },
+        "MAE": {
+          "mean": 10.600125312805176,
+          "std": 0.2591424607454625
+        },
+        "SMAPE_pct": {
+          "mean": 27.57720120747884,
+          "std": 0.7256721865128716
+        }
+      },
+      "seeds": [
+        21,
+        42,
+        84
+      ],
+      "median_plot_seed": 84
+    },
+    {
+      "mode": "with_history",
+      "features": [
+        "WOB",
+        "SPPA",
+        "Torque",
+        "RPM",
+        "TFLO",
+        "MudWeight",
+        "Diameter",
+        "HKLD",
+        "TVD",
+        "Gamma",
+        "LagROP"
+      ],
+      "best_model": {
+        "channels": [
+          16,
+          24
+        ],
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch": 256
+      },
+      "selected_epochs": 12,
+      "best_continual_strategy": {
+        "update_block": 250,
+        "replay_size": 1500,
+        "lr": 0.0001,
+        "epochs": 3
+      },
+      "A5_static_validation": {
+        "R2": 0.9863348100471351,
+        "RMSE": 1.8599069118499756,
+        "MAE": 0.3896910548210144,
+        "SMAPE_pct": 2.072751760482788
+      },
+      "A5_continual_strategy_validation": {
+        "R2": 0.9864379138911794,
+        "RMSE": 1.852877140045166,
+        "MAE": 0.397550106048584,
+        "SMAPE_pct": 2.473187208175659
+      },
+      "A6_summary": {
+        "R2": {
+          "mean": 0.9831368976206568,
+          "std": 0.00013029552663434589
+        },
+        "RMSE": {
+          "mean": 2.587442318598429,
+          "std": 0.009987652631235616
+        },
+        "MAE": {
+          "mean": 0.6133266488711039,
+          "std": 0.018682035174134592
+        },
+        "SMAPE_pct": {
+          "mean": 1.927098234494527,
+          "std": 0.3390570316188531
+        }
+      },
+      "seeds": [
+        21,
+        42,
+        84
+      ],
+      "median_plot_seed": 42
+    }
+  ]
+}
